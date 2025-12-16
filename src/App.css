@@ -1,0 +1,16 @@
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  background-color: #f0f0f0;
+}
+
+@media (max-width: 480px) {
+  .app-container {
+    padding: 16px;
+    align-items: flex-start;
+    padding-top: 20px;
+  }
+}

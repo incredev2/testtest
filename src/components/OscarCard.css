@@ -1,0 +1,151 @@
+.oscar-card {
+  background-color: #ffffff;
+  padding: 20px 24px;
+  max-width: 100%;
+  width: 100%;
+  margin: 0 auto;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  color: #000000;
+}
+
+.oscar-header {
+  margin-bottom: 16px;
+}
+
+.oscar-logo {
+  height: 20px;
+  width: auto;
+  color: rgb(79, 80, 255);
+  display: block;
+}
+
+.member-info {
+  margin-bottom: 20px;
+}
+
+.member-name {
+  font-size: 28px;
+  font-weight: 700;
+  color: #000000;
+  margin: 0 0 8px 0;
+  line-height: 1.2;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+}
+
+.plan-type {
+  font-size: 16px;
+  font-weight: 400;
+  color: #000000;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.card-section {
+  margin-bottom: 0;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  /* border-top: 1px solid #e0e0e0; */
+}
+
+.card-section:first-of-type {
+  border-top: none;
+  padding-top: 0;
+}
+
+.card-section:not(:last-of-type) {
+  border-bottom: 1px solid #e0e0e0;
+  margin-bottom: 0;
+}
+
+.card-section:last-of-type {
+  padding-bottom: 0;
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: 400;
+  color: #000000;
+  margin: 0 0 2px 0;
+  line-height: 1.5;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0;
+  flex-wrap: wrap;
+}
+
+.info-label {
+  font-size: 14px;
+  font-weight: 400;
+  color: #000000;
+  flex: 0 1 auto;
+  line-height: 1.5;
+}
+
+.info-value {
+  font-size: 14px;
+  font-weight: 400;
+  color: #000000;
+  text-align: right;
+  flex: 0 0 auto;
+  margin-left: 16px;
+  line-height: 1.5;
+}
+
+.cost-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.cost-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.cost-row:last-child {
+  padding-bottom: 0;
+}
+
+.service-name {
+  font-size: 14px;
+  font-weight: 400;
+  color: #000000;
+  flex: 1;
+  line-height: 1.5;
+}
+
+.cost-value {
+  font-size: 14px;
+  font-weight: 400;
+  color: #000000;
+  text-align: right;
+  flex: 0 0 auto;
+  margin-left: 16px;
+  line-height: 1.5;
+}
+
+/* Mobile-first responsive design */
+@media (max-width: 480px) {
+  .oscar-card {
+    padding: 20px 24px;
+    border-radius: 12px;
+  }
+
+  .oscar-logo {
+    height: 18px;
+  }
+
+  .member-name {
+    font-size: 24px;
+  }
+}
+
